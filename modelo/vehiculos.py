@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod
 from datetime import datetime
 
-#1. ABSTRACCIÓN: Plantilla base que no se puede instanciar directamente
+#1. ABSTRACCION: Plantilla base que no se puede instanciar directamente
 class vehiculo(ABC):
     def __init__ (self, placa: str, hora_ingreso:datetime):
         self.__placa = placa.upper()
