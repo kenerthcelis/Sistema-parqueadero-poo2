@@ -16,3 +16,9 @@ Aplicación de escritorio desarrollada en **Python** aplicando los pilares de la
    ```bash
    python3 main.py
    ```
+
+
+## Cómo crear el ejecutable
+El flujo "Crear exe" de GitHub Actions genera SistemaParqueadero.exe.
+Se ejecuta en Actions > Crear exe > Run workflow.
+El .exe debe estar en la misma carpeta que parqueadero.db.
