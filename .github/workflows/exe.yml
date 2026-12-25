@@ -1,0 +1,17 @@
+name: Crear exe
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --windowed --name SistemaParqueadero main.py
+      - run: copy parqueadero.db dist
+      - uses: actions/upload-artifact@v6
+        with:
+          name: SistemaParqueadero
+          path: dist/
